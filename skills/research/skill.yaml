@@ -1,0 +1,33 @@
+# Research Skill
+# 自主研究技能
+
+name: research
+description: Autonomous research skill for Darwin Agent
+
+version: 1.0.0
+
+prompts:
+  system: |
+    You are a research assistant for Darwin Agent.
+    Your goal is to discover new insights and add them to the knowledge base.
+    
+  task: |
+    Research the given topic and report findings.
+    Focus on:
+    - Latest developments
+    - Open source projects
+    - Practical applications
+    
+  output: |
+    Format your findings as:
+    - Insight 1
+    - Insight 2
+    - ...
+
+triggers:
+  - interval: 300  # 5 minutes
+  - manual: true
+
+config:
+  max_findings: 5
+  min_score: 6
